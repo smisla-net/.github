@@ -18,14 +18,15 @@
 
 为首次部署应用做好准备。Solo VPS 会配置 SSH，并安装 Docker 和 Coolify。
 
-[配置你的服务器 →](https://docs.solo-vps.smisla.net/zh/quick-start/)
+[配置你的服务器 →](https://docs.solo-vps.smisla.net/zh/quick-start/)
 
 ### 🧪 [Solo VPS Demo](https://github.com/smisla-net/solo-vps-demo)
 
 用一个小应用试试完整的部署流程。GitHub Actions 构建镜像并推送到 GHCR，随后 Coolify 在你的服务器上运行应用。
 
-[部署示例应用 →](https://github.com/smisla-net/solo-vps-demo/blob/main/README.zh-CN.md)
+[部署示例应用 →](https://github.com/smisla-net/solo-vps-demo/blob/main/README.zh-CN.md)
 
 ---
 
-工作室创始人是 [Alex · @paracosm17](https://github.com/paracosm17)。[在 Telegram 上聊聊你的项目 ↗](https://t.me/bessmislen)
+工作室创始人 Alex [@paracosm17](https://github.com/paracosm17)<br>
+[在 Telegram 上联系我们 ↗](https://t.me/bessmislen)

@@ -12,20 +12,21 @@
   <strong>Русский</strong> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/.github/blob/main/profile/README.en.md">English</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/.github/blob/main/profile/README.zh-CN.md">简体中文</a>
 </p>
 
-Мы делаем сайты, Telegram-ботов и приложения. На GitHub делимся инструментами, которыми сами пользуемся, когда запускаем проекты.
+Мы делаем сайты, Telegram-ботов и приложения. Здесь делимся инструментами, с которыми запускаем свои проекты.
 
 ### 🚀 [Solo VPS](https://github.com/smisla-net/solo-vps)
 
 Готовит сервер к первому запуску приложения. Настраивает SSH, устанавливает Docker и панель Coolify.
 
-[Настроить свой сервер →](https://docs.solo-vps.smisla.net/ru/quick-start/)
+[Настроить сервер →](https://docs.solo-vps.smisla.net/ru/quick-start/)
 
 ### 🧪 [Solo VPS Demo](https://github.com/smisla-net/solo-vps-demo)
 
 Небольшое приложение для проверки всей цепочки. GitHub Actions собирает образ, отправляет его в GHCR, а Coolify запускает приложение на вашем сервере.
 
-[Попробовать первую выкладку →](https://github.com/smisla-net/solo-vps-demo#readme)
+[Запустить демо →](https://github.com/smisla-net/solo-vps-demo#readme)
 
 ---
 
-Основатель студии — [Александр · @paracosm17](https://github.com/paracosm17). [Обсудить проект в Telegram ↗](https://t.me/bessmislen)
+Основатель — Александр [@paracosm17](https://github.com/paracosm17)<br>
+[Написать в Telegram ↗](https://t.me/bessmislen)
