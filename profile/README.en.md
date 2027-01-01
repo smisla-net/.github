@@ -42,3 +42,9 @@ A self-hosted payment gateway for online stores. Create a test invoice in the de
 Configure SSH and install Docker and Coolify on Debian or Ubuntu. After deployment, check your backups and test a restore.
 
 **[Set up a server →](https://docs.solo-vps.smisla.net/quick-start/)** · [User guide](https://github.com/smisla-net/solo-vps/blob/main/README.en.md)
+
+### 🔬 Huetix Blockchain
+
+How can a wallet keep its address after a key change? Follow the 12 blocks between a recovery request and the new key taking effect. Explore the recorded example without installing anything or creating an account.
+
+**[Open block 28 →](https://studio-preview.smisla.net/en/huetix-blockchain/#block-28)** · [How we tested the transfers](https://studio-preview.smisla.net/en/blog/huetix-blockchain/)

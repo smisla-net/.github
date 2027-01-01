@@ -42,3 +42,9 @@
 Настройте SSH, установите Docker и Coolify на Debian или Ubuntu. После первого запуска проверьте резервную копию и восстановление.
 
 **[Настроить сервер →](https://docs.solo-vps.smisla.net/ru/quick-start/)** · [Руководство](https://github.com/smisla-net/solo-vps/blob/main/README.md)
+
+### 🔬 Huetix Blockchain
+
+Как вернуть доступ к кошельку, сохранив адрес? В учебной сети между заявкой и сменой ключа проходит 12 блоков. Проследите за ними без установки и регистрации.
+
+**[Открыть блок №28 →](https://studio-preview.smisla.net/huetix-blockchain/#block-28)** · [Как мы проверяли переводы](https://studio-preview.smisla.net/blog/huetix-blockchain/)

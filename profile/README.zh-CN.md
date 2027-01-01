@@ -42,3 +42,9 @@
 在 Debian 或 Ubuntu 上配置 SSH，安装 Docker 和 Coolify。部署完成后，检查备份并测试恢复流程。
 
 **[配置服务器 →](https://docs.solo-vps.smisla.net/zh/quick-start/)** · [使用指南](https://github.com/smisla-net/solo-vps/blob/main/README.zh-CN.md)
+
+### 🔬 Huetix Blockchain
+
+钱包更换密钥后，为什么地址没变？从提交恢复申请到新密钥生效，测试网络经过了 12 个区块。无需安装或注册，即可查看这段教学记录。
+
+**[打开第 28 个区块 →](https://studio-preview.smisla.net/zh/huetix-blockchain/#block-28)** · [我们如何测试转账](https://studio-preview.smisla.net/zh/blog/huetix-blockchain/)
