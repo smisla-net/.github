@@ -1,15 +1,15 @@
 <p align="center">
   <a href="https://smisla.net/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/smisla-net/.github/main/profile/assets/banner-dark.png">
-      <img src="https://raw.githubusercontent.com/smisla-net/.github/main/profile/assets/banner.png" width="100%" alt="смысла.нет · Сайты, боты и приложения">
+      <source media="(prefers-color-scheme: dark)" srcset="profile/assets/banner-dark.png">
+      <img src="profile/assets/banner.png" width="100%" alt="смысла.нет · Сайты, боты и приложения">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://smisla.net/"><img src="https://raw.githubusercontent.com/smisla-net/.github/main/profile/assets/smisla-mark.svg" width="22" height="22" align="top" alt="">&nbsp;<strong>смысла.нет</strong></a><br>
-  <strong>Русский</strong> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/.github/blob/main/README.en.md">English</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/.github/blob/main/README.zh-CN.md">简体中文</a>
+  <a href="https://smisla.net/"><img src="profile/assets/smisla-mark.svg" width="22" height="22" align="top" alt="">&nbsp;<strong>смысла.нет</strong></a><br>
+  <strong>Русский</strong> &nbsp;·&nbsp; <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 # Профиль студии на GitHub

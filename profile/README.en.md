@@ -12,21 +12,33 @@
   <a href="https://github.com/smisla-net/.github/blob/main/profile/README.md">Русский</a> &nbsp;·&nbsp; <strong>English</strong> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/.github/blob/main/profile/README.zh-CN.md">简体中文</a>
 </p>
 
-We build websites, Telegram bots and apps. Here we share the tools we use to put our own projects online.
+**Studio projects**
 
-### 🚀 [Solo VPS](https://github.com/smisla-net/solo-vps)
+Play with a friend in Telegram, trace a payment in Huetix, or get a server ready for your own app with Solo VPS.
 
-Get a server ready for your first app. Solo VPS configures SSH and installs Docker and Coolify.
+### 🎮 [Igrushek.net](https://github.com/smisla-net/igrushek-net)
 
-[Set up your server →](https://docs.solo-vps.smisla.net/quick-start/)
+<a href="https://github.com/smisla-net/igrushek-net/releases"><img src="https://img.shields.io/github/v/release/smisla-net/igrushek-net?style=flat&amp;label=release&amp;labelColor=242423&amp;color=c52f12" alt="GitHub releases"></a>
+<a href="https://t.me/igrushek_net_bot"><img src="https://img.shields.io/badge/Telegram-45%20games-c52f12?style=flat&amp;labelColor=242423" alt="45 two-player games"></a>
 
-### 🧪 [Solo VPS Demo](https://github.com/smisla-net/solo-vps-demo)
+Type `@igrushek_net_bot fleet` in a chat with a friend. You both see where shots land, but only you can see your ships.
 
-Try the full deployment process with a small app. GitHub Actions builds an image and pushes it to GHCR. Coolify runs the app on your server.
+**[Open the bot →](https://t.me/igrushek_net_bot)** · [Game catalog](https://github.com/smisla-net/igrushek-net/blob/main/CATALOG.en.md)
 
-[Deploy the demo →](https://github.com/smisla-net/solo-vps-demo/blob/main/README.en.md)
+### 💳 [Huetix](https://github.com/smisla-net/huetix)
 
----
+<a href="https://github.com/smisla-net/huetix/releases"><img src="https://img.shields.io/github/v/release/smisla-net/huetix?include_prereleases&amp;style=flat&amp;label=beta&amp;labelColor=242423&amp;color=c52f12" alt="GitHub releases"></a>
+<a href="https://github.com/smisla-net/huetix/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-c52f12?style=flat&amp;labelColor=242423" alt="License GPL-3.0"></a>
 
-Founded by Alex [@paracosm17](https://github.com/paracosm17)<br>
-[Talk to us on Telegram ↗](https://t.me/bessmislen)
+A self-hosted payment gateway for online stores. Create a test invoice in the demo and see how a store receives a payment notification.
+
+**[Try the demo →](https://demo.huetix.smisla.net/)** · [Documentation](https://docs.huetix.smisla.net/?lang=en)
+
+### 🛠️ [Solo VPS](https://github.com/smisla-net/solo-vps)
+
+<a href="https://github.com/smisla-net/solo-vps/releases"><img src="https://img.shields.io/github/v/release/smisla-net/solo-vps?style=flat&amp;label=release&amp;labelColor=242423&amp;color=c52f12" alt="GitHub releases"></a>
+<a href="https://github.com/smisla-net/solo-vps/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-c52f12?style=flat&amp;labelColor=242423" alt="License Apache-2.0"></a>
+
+Configure SSH and install Docker and Coolify on Debian or Ubuntu. After deployment, check your backups and test a restore.
+
+**[Set up a server →](https://docs.solo-vps.smisla.net/quick-start/)** · [User guide](https://github.com/smisla-net/solo-vps/blob/main/README.en.md)

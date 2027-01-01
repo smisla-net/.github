@@ -12,21 +12,33 @@
   <a href="https://github.com/smisla-net/.github/blob/main/profile/README.md">Русский</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/.github/blob/main/profile/README.en.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
 </p>
 
-我们开发网站、Telegram 机器人和应用。在 GitHub 上，我们分享工作室部署项目时使用的工具。
+**工作室项目**
 
-### 🚀 [Solo VPS](https://github.com/smisla-net/solo-vps)
+在 Telegram 里和好友对战，用 Huetix 核对订单付款，或用 Solo VPS 为自己的应用配置服务器。
 
-为首次部署应用做好准备。Solo VPS 会配置 SSH，并安装 Docker 和 Coolify。
+### 🎮 [Igrushek.net · 双人游戏](https://github.com/smisla-net/igrushek-net)
 
-[配置你的服务器 →](https://docs.solo-vps.smisla.net/zh/quick-start/)
+<a href="https://github.com/smisla-net/igrushek-net/releases"><img src="https://img.shields.io/github/v/release/smisla-net/igrushek-net?style=flat&amp;label=%E7%89%88%E6%9C%AC&amp;labelColor=242423&amp;color=c52f12" alt="GitHub 版本"></a>
+<a href="https://t.me/igrushek_net_bot"><img src="https://img.shields.io/badge/Telegram-45%20%E6%AC%BE%E6%B8%B8%E6%88%8F-c52f12?style=flat&amp;labelColor=242423" alt="45 款双人游戏"></a>
 
-### 🧪 [Solo VPS Demo](https://github.com/smisla-net/solo-vps-demo)
+在好友聊天中输入 `@igrushek_net_bot fleet`，选择海战。双方都能看到每次射击的结果，但只有你能看到自己的舰队。
 
-用一个小应用试试完整的部署流程。GitHub Actions 构建镜像并推送到 GHCR，随后 Coolify 在你的服务器上运行应用。
+**[打开机器人 →](https://t.me/igrushek_net_bot)** · [游戏目录](https://github.com/smisla-net/igrushek-net/blob/main/CATALOG.zh-CN.md)
 
-[部署示例应用 →](https://github.com/smisla-net/solo-vps-demo/blob/main/README.zh-CN.md)
+### 💳 [Huetix](https://github.com/smisla-net/huetix)
 
----
+<a href="https://github.com/smisla-net/huetix/releases"><img src="https://img.shields.io/github/v/release/smisla-net/huetix?include_prereleases&amp;style=flat&amp;label=%E6%B5%8B%E8%AF%95%E7%89%88&amp;labelColor=242423&amp;color=c52f12" alt="GitHub 版本"></a>
+<a href="https://github.com/smisla-net/huetix/blob/main/LICENSE"><img src="https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-GPL--3.0-c52f12?style=flat&amp;labelColor=242423" alt="许可证 GPL-3.0"></a>
 
-工作室创始人 Alex [@paracosm17](https://github.com/paracosm17)<br>
-[在 Telegram 上联系我们 ↗](https://t.me/bessmislen)
+可自行部署的网店支付网关。在演示环境中创建测试账单，了解商店如何接收付款通知。
+
+**[查看演示 →](https://demo.huetix.smisla.net/)** · [文档](https://docs.huetix.smisla.net/zh/)
+
+### 🛠️ [Solo VPS](https://github.com/smisla-net/solo-vps)
+
+<a href="https://github.com/smisla-net/solo-vps/releases"><img src="https://img.shields.io/github/v/release/smisla-net/solo-vps?style=flat&amp;label=%E7%89%88%E6%9C%AC&amp;labelColor=242423&amp;color=c52f12" alt="GitHub 版本"></a>
+<a href="https://github.com/smisla-net/solo-vps/blob/main/LICENSE"><img src="https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-Apache--2.0-c52f12?style=flat&amp;labelColor=242423" alt="许可证 Apache-2.0"></a>
+
+在 Debian 或 Ubuntu 上配置 SSH，安装 Docker 和 Coolify。部署完成后，检查备份并测试恢复流程。
+
+**[配置服务器 →](https://docs.solo-vps.smisla.net/zh/quick-start/)** · [使用指南](https://github.com/smisla-net/solo-vps/blob/main/README.zh-CN.md)
