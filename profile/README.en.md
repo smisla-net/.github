@@ -12,39 +12,68 @@
   <a href="https://github.com/smisla-net/.github/blob/main/profile/README.md">Русский</a> &nbsp;·&nbsp; <strong>English</strong> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/.github/blob/main/profile/README.zh-CN.md">简体中文</a>
 </p>
 
-**Studio projects**
+<h2 align="center">
+  <a href="https://github.com/smisla-net/huetix-blockchain-releases"><img src="https://raw.githubusercontent.com/smisla-net/.github/main/profile/assets/blockchain-mark.svg" width="26" height="26" align="top" alt="">&nbsp;Huetix Blockchain</a>
+</h2>
 
-Play with a friend in Telegram, trace a payment in Huetix, or get a server ready for your own app with Solo VPS.
+<p align="center">
+  <a href="https://github.com/smisla-net/huetix-blockchain-releases/releases"><img src="https://img.shields.io/badge/version-v0.37.1-c52f12?style=flat&amp;labelColor=242423" alt="version v0.37.1"></a>
+  <a href="https://blockchain.smisla.net/?lang=en#/wallet"><img src="https://img.shields.io/badge/testnet-local%2F5-c52f12?style=flat&amp;labelColor=242423" alt="testnet local/5"></a>
+</p>
 
-### 🎮 [Igrushek.net](https://github.com/smisla-net/igrushek-net)
+<p align="center">Create a wallet, send test HTX by QR code and find the transfer in its block.</p>
 
-<a href="https://github.com/smisla-net/igrushek-net/releases"><img src="https://img.shields.io/github/v/release/smisla-net/igrushek-net?style=flat&amp;label=release&amp;labelColor=242423&amp;color=c52f12" alt="GitHub releases"></a>
-<a href="https://t.me/igrushek_net_bot"><img src="https://img.shields.io/badge/Telegram-45%20games-c52f12?style=flat&amp;labelColor=242423" alt="45 two-player games"></a>
+<p align="center">
+  <a href="https://blockchain.smisla.net/?lang=en#/wallet"><strong>Open wallet&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://studio-preview.smisla.net/en/projects/huetix-blockchain/">About the project</a>
+</p>
 
-Type `@igrushek_net_bot fleet` in a chat with a friend. You both see where shots land, but only you can see your ships.
+<hr>
 
-**[Open the bot →](https://t.me/igrushek_net_bot)** · [Game catalog](https://github.com/smisla-net/igrushek-net/blob/main/CATALOG.en.md)
+<h2 align="center">
+  <a href="https://github.com/smisla-net/igrushek-net"><img src="https://raw.githubusercontent.com/smisla-net/.github/main/profile/assets/igrushek-avatar.jpg" width="26" height="26" align="top" alt="">&nbsp;Igrushek.net</a>
+</h2>
 
-### 💳 [Huetix](https://github.com/smisla-net/huetix)
+<p align="center">
+  <a href="https://github.com/smisla-net/igrushek-net/releases"><img src="https://img.shields.io/github/v/release/smisla-net/igrushek-net?style=flat&amp;label=release&amp;labelColor=242423&amp;color=c52f12" alt="GitHub releases"></a>
+  <a href="https://t.me/igrushek_net_bot"><img src="https://img.shields.io/badge/Telegram-45%20games-c52f12?style=flat&amp;labelColor=242423" alt="45 two-player games"></a>
+</p>
 
-<a href="https://github.com/smisla-net/huetix/releases"><img src="https://img.shields.io/github/v/release/smisla-net/huetix?include_prereleases&amp;style=flat&amp;label=beta&amp;labelColor=242423&amp;color=c52f12" alt="GitHub releases"></a>
-<a href="https://github.com/smisla-net/huetix/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-c52f12?style=flat&amp;labelColor=242423" alt="License GPL-3.0"></a>
+<p align="center">Type <code>@igrushek_net_bot fleet</code> in a Telegram chat to challenge a friend to a game of Battleship.</p>
 
-A self-hosted payment gateway for online stores. Create a test invoice in the demo and see how a store receives a payment notification.
+<p align="center">
+  <a href="https://t.me/igrushek_net_bot"><strong>Open the bot&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/igrushek-net/blob/main/CATALOG.en.md">Game catalog</a>
+</p>
 
-**[Try the demo →](https://demo.huetix.smisla.net/)** · [Documentation](https://docs.huetix.smisla.net/?lang=en)
+<hr>
 
-### 🛠️ [Solo VPS](https://github.com/smisla-net/solo-vps)
+<h2 align="center">
+  <a href="https://github.com/smisla-net/huetix"><img src="https://raw.githubusercontent.com/smisla-net/.github/main/profile/assets/huetix-mark.svg" width="26" height="26" align="top" alt="">&nbsp;Huetix</a>
+</h2>
 
-<a href="https://github.com/smisla-net/solo-vps/releases"><img src="https://img.shields.io/github/v/release/smisla-net/solo-vps?style=flat&amp;label=release&amp;labelColor=242423&amp;color=c52f12" alt="GitHub releases"></a>
-<a href="https://github.com/smisla-net/solo-vps/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-c52f12?style=flat&amp;labelColor=242423" alt="License Apache-2.0"></a>
+<p align="center">
+  <a href="https://github.com/smisla-net/huetix/releases"><img src="https://img.shields.io/github/v/release/smisla-net/huetix?include_prereleases&amp;style=flat&amp;label=beta&amp;labelColor=242423&amp;color=c52f12" alt="GitHub releases"></a>
+  <a href="https://github.com/smisla-net/huetix/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-c52f12?style=flat&amp;labelColor=242423" alt="License GPL-3.0"></a>
+</p>
 
-Configure SSH and install Docker and Coolify on Debian or Ubuntu. After deployment, check your backups and test a restore.
+<p align="center">Create a test invoice in the payment gateway demo and see how a store receives a payment notification.</p>
 
-**[Set up a server →](https://docs.solo-vps.smisla.net/quick-start/)** · [User guide](https://github.com/smisla-net/solo-vps/blob/main/README.en.md)
+<p align="center">
+  <a href="https://demo.huetix.smisla.net/"><strong>Try the demo&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://docs.huetix.smisla.net/?lang=en">Documentation</a>
+</p>
 
-### 🔬 Huetix Blockchain
+<hr>
 
-How can a wallet keep its address after a key change? Follow the 12 blocks between a recovery request and the new key taking effect. Explore the recorded example without installing anything or creating an account.
+<h2 align="center">
+  <a href="https://github.com/smisla-net/solo-vps"><img src="https://raw.githubusercontent.com/smisla-net/.github/main/profile/assets/solo-vps-mark.svg" width="26" height="26" align="top" alt="">&nbsp;Solo VPS</a>
+</h2>
 
-**[Open block 28 →](https://studio-preview.smisla.net/en/huetix-blockchain/#block-28)** · [How we tested the transfers](https://studio-preview.smisla.net/en/blog/huetix-blockchain/)
+<p align="center">
+  <a href="https://github.com/smisla-net/solo-vps/releases"><img src="https://img.shields.io/github/v/release/smisla-net/solo-vps?style=flat&amp;label=release&amp;labelColor=242423&amp;color=c52f12" alt="GitHub releases"></a>
+  <a href="https://github.com/smisla-net/solo-vps/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-c52f12?style=flat&amp;labelColor=242423" alt="License Apache-2.0"></a>
+</p>
+
+<p align="center">Set up SSH, Docker and Coolify on Debian or Ubuntu, then test a restore from a backup.</p>
+
+<p align="center">
+  <a href="https://docs.solo-vps.smisla.net/quick-start/"><strong>Set up a server&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/solo-vps/blob/main/README.en.md">User guide</a>
+</p>
