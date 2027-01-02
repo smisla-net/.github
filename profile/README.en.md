@@ -17,14 +17,14 @@
 </h2>
 
 <p align="center">
-  <a href="https://github.com/smisla-net/huetix-blockchain-releases/blob/main/RELEASE.md"><img src="https://img.shields.io/badge/version-v0.37.1-c52f12?style=flat&amp;labelColor=242423" alt="version v0.37.1"></a>
-  <a href="https://github.com/smisla-net/huetix-blockchain-releases/blob/main/README.en.md"><img src="https://img.shields.io/badge/testnet-local%2F5-c52f12?style=flat&amp;labelColor=242423" alt="testnet local/5"></a>
+  <a href="https://github.com/smisla-net/huetix-blockchain-releases/releases"><img src="https://img.shields.io/badge/version-v0.37.1-c52f12?style=flat&amp;labelColor=242423" alt="version v0.37.1"></a>
+  <a href="https://blockchain.smisla.net/?lang=en#/wallet"><img src="https://img.shields.io/badge/testnet-local%2F5-c52f12?style=flat&amp;labelColor=242423" alt="testnet local/5"></a>
 </p>
 
 <p align="center">Create a wallet, send test HTX by QR code and find the transfer in its block.</p>
 
 <p align="center">
-  <a href="https://github.com/smisla-net/huetix-blockchain-releases/blob/main/README.en.md"><strong>First transfer&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://studio-preview.smisla.net/en/blog/huetix-blockchain/">Wallet recovery</a>
+  <a href="https://blockchain.smisla.net/?lang=en#/wallet"><strong>Open wallet&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://studio-preview.smisla.net/en/projects/huetix-blockchain/">About the project</a>
 </p>
 
 <hr>

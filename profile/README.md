@@ -17,14 +17,14 @@
 </h2>
 
 <p align="center">
-  <a href="https://github.com/smisla-net/huetix-blockchain-releases/blob/main/RELEASE.md"><img src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.37.1-c52f12?style=flat&amp;labelColor=242423" alt="версия v0.37.1"></a>
-  <a href="https://github.com/smisla-net/huetix-blockchain-releases/blob/main/README.md"><img src="https://img.shields.io/badge/%D1%82%D0%B5%D1%81%D1%82%D0%BD%D0%B5%D1%82-local%2F5-c52f12?style=flat&amp;labelColor=242423" alt="тестнет local/5"></a>
+  <a href="https://github.com/smisla-net/huetix-blockchain-releases/releases"><img src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.37.1-c52f12?style=flat&amp;labelColor=242423" alt="версия v0.37.1"></a>
+  <a href="https://blockchain.smisla.net/#/wallet"><img src="https://img.shields.io/badge/%D1%82%D0%B5%D1%81%D1%82%D0%BD%D0%B5%D1%82-local%2F5-c52f12?style=flat&amp;labelColor=242423" alt="тестнет local/5"></a>
 </p>
 
 <p align="center">Создайте кошелёк, отправьте тестовые HTX по QR-коду и найдите свой перевод в блоке.</p>
 
 <p align="center">
-  <a href="https://github.com/smisla-net/huetix-blockchain-releases/blob/main/README.md"><strong>Первый перевод&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://studio-preview.smisla.net/blog/huetix-blockchain/">Восстановление доступа</a>
+  <a href="https://blockchain.smisla.net/#/wallet"><strong>Открыть кошелёк&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://studio-preview.smisla.net/projects/huetix-blockchain/">О проекте</a>
 </p>
 
 <hr>

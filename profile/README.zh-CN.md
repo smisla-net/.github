@@ -17,14 +17,14 @@
 </h2>
 
 <p align="center">
-  <a href="https://github.com/smisla-net/huetix-blockchain-releases/blob/main/RELEASE.md"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.37.1-c52f12?style=flat&amp;labelColor=242423" alt="版本 v0.37.1"></a>
-  <a href="https://github.com/smisla-net/huetix-blockchain-releases/blob/main/README.zh-CN.md"><img src="https://img.shields.io/badge/%E6%B5%8B%E8%AF%95%E7%BD%91-local%2F5-c52f12?style=flat&amp;labelColor=242423" alt="测试网 local/5"></a>
+  <a href="https://github.com/smisla-net/huetix-blockchain-releases/releases"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.37.1-c52f12?style=flat&amp;labelColor=242423" alt="版本 v0.37.1"></a>
+  <a href="https://blockchain.smisla.net/?lang=zh-CN#/wallet"><img src="https://img.shields.io/badge/%E6%B5%8B%E8%AF%95%E7%BD%91-local%2F5-c52f12?style=flat&amp;labelColor=242423" alt="测试网 local/5"></a>
 </p>
 
 <p align="center">创建钱包，扫码转出测试 HTX，再到区块中找到这笔交易。</p>
 
 <p align="center">
-  <a href="https://github.com/smisla-net/huetix-blockchain-releases/blob/main/README.zh-CN.md"><strong>首次转账&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://studio-preview.smisla.net/zh/blog/huetix-blockchain/">钱包恢复</a>
+  <a href="https://blockchain.smisla.net/?lang=zh-CN#/wallet"><strong>打开钱包&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://studio-preview.smisla.net/zh/projects/huetix-blockchain/">项目介绍</a>
 </p>
 
 <hr>
