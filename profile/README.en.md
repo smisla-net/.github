@@ -29,7 +29,7 @@
 <p align="center">Create a test wallet, send HTX by QR code and find the transfer in its block.</p>
 
 <p align="center">
-  <a href="https://blockchain.smisla.net/?lang=en#/wallet"><strong>Open wallet&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://studio-preview.smisla.net/en/projects/huetix-blockchain/">About the project</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/huetix-blockchain">Code</a>
+  <a href="https://blockchain.smisla.net/?lang=en#/wallet"><strong>Wallet&nbsp;→</strong></a> · <a href="https://studio-preview.smisla.net/en/projects/huetix-blockchain/">Project</a> · <a href="https://github.com/smisla-net/huetix-blockchain">Code</a>
 </p>
 
 <h3 align="center">
@@ -49,7 +49,7 @@
 <p align="center">Play Battleship with a friend in Telegram. Type <code>@igrushek_net_bot fleet</code> in the chat.</p>
 
 <p align="center">
-  <a href="https://t.me/igrushek_net_bot"><strong>Open the bot&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/igrushek-net/blob/main/CATALOG.en.md">Game catalog</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/igrushek-net">Code</a>
+  <a href="https://t.me/igrushek_net_bot"><strong>Play&nbsp;→</strong></a> · <a href="https://github.com/smisla-net/igrushek-net/blob/main/CATALOG.en.md">Game catalog</a> · <a href="https://github.com/smisla-net/igrushek-net">Code</a>
 </p>
 
 <h3 align="center">
@@ -69,7 +69,7 @@
 <p align="center">Create a test invoice and see how a store receives the payment notification.</p>
 
 <p align="center">
-  <a href="https://demo.huetix.smisla.net/"><strong>Try the demo&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://docs.huetix.smisla.net/?lang=en">Documentation</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/huetix">Code</a>
+  <a href="https://demo.huetix.smisla.net/"><strong>Demo&nbsp;→</strong></a> · <a href="https://docs.huetix.smisla.net/?lang=en">Documentation</a> · <a href="https://github.com/smisla-net/huetix">Code</a>
 </p>
 
 <h3 align="center">
@@ -89,5 +89,5 @@
 <p align="center">Set up SSH, Docker and Coolify on Debian or Ubuntu, then test a restore from a backup.</p>
 
 <p align="center">
-  <a href="https://docs.solo-vps.smisla.net/quick-start/"><strong>Set up a server&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/solo-vps/blob/main/README.en.md">User guide</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/solo-vps">Code</a>
+  <a href="https://docs.solo-vps.smisla.net/quick-start/"><strong>Setup&nbsp;→</strong></a> · <a href="https://github.com/smisla-net/solo-vps/blob/main/README.en.md">User guide</a> · <a href="https://github.com/smisla-net/solo-vps">Code</a>
 </p>

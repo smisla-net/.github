@@ -29,7 +29,7 @@
 <p align="center">在测试网中创建钱包，扫码转出 HTX，再到区块中找到这笔交易。</p>
 
 <p align="center">
-  <a href="https://blockchain.smisla.net/?lang=zh-CN#/wallet"><strong>打开钱包&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://studio-preview.smisla.net/zh/projects/huetix-blockchain/">项目介绍</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/huetix-blockchain">源码</a>
+  <a href="https://blockchain.smisla.net/?lang=zh-CN#/wallet"><strong>打开钱包&nbsp;→</strong></a> · <a href="https://studio-preview.smisla.net/zh/projects/huetix-blockchain/">项目介绍</a> · <a href="https://github.com/smisla-net/huetix-blockchain">源码</a>
 </p>
 
 <h3 align="center">
@@ -49,7 +49,7 @@
 <p align="center">在 Telegram 聊天中输入 <code>@igrushek_net_bot fleet</code>，即可邀请好友玩海战。</p>
 
 <p align="center">
-  <a href="https://t.me/igrushek_net_bot"><strong>打开机器人&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/igrushek-net/blob/main/CATALOG.zh-CN.md">游戏目录</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/igrushek-net">源码</a>
+  <a href="https://t.me/igrushek_net_bot"><strong>开始游戏&nbsp;→</strong></a> · <a href="https://github.com/smisla-net/igrushek-net/blob/main/CATALOG.zh-CN.md">游戏目录</a> · <a href="https://github.com/smisla-net/igrushek-net">源码</a>
 </p>
 
 <h3 align="center">
@@ -69,7 +69,7 @@
 <p align="center">创建测试账单，查看网店如何接收付款通知。</p>
 
 <p align="center">
-  <a href="https://demo.huetix.smisla.net/"><strong>查看演示&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://docs.huetix.smisla.net/zh/">文档</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/huetix">源码</a>
+  <a href="https://demo.huetix.smisla.net/"><strong>查看演示&nbsp;→</strong></a> · <a href="https://docs.huetix.smisla.net/zh/">文档</a> · <a href="https://github.com/smisla-net/huetix">源码</a>
 </p>
 
 <h3 align="center">
@@ -89,5 +89,5 @@
 <p align="center">在 Debian 或 Ubuntu 上配置 SSH、Docker 和 Coolify，然后测试从备份恢复数据。</p>
 
 <p align="center">
-  <a href="https://docs.solo-vps.smisla.net/zh/quick-start/"><strong>配置服务器&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/solo-vps/blob/main/README.zh-CN.md">使用指南</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/solo-vps">源码</a>
+  <a href="https://docs.solo-vps.smisla.net/zh/quick-start/"><strong>配置服务器&nbsp;→</strong></a> · <a href="https://github.com/smisla-net/solo-vps/blob/main/README.zh-CN.md">使用指南</a> · <a href="https://github.com/smisla-net/solo-vps">源码</a>
 </p>

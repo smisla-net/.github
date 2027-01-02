@@ -29,7 +29,7 @@
 <p align="center">В тестовой сети можно создать кошелёк, отправить HTX по QR и найти перевод в блоке.</p>
 
 <p align="center">
-  <a href="https://blockchain.smisla.net/#/wallet"><strong>Открыть кошелёк&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://studio-preview.smisla.net/projects/huetix-blockchain/">О проекте</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/huetix-blockchain">Код</a>
+  <a href="https://blockchain.smisla.net/#/wallet"><strong>Кошелёк&nbsp;→</strong></a> · <a href="https://studio-preview.smisla.net/projects/huetix-blockchain/">О проекте</a> · <a href="https://github.com/smisla-net/huetix-blockchain">Код</a>
 </p>
 
 <h3 align="center">
@@ -49,7 +49,7 @@
 <p align="center">Сыграйте в морской бой с другом прямо в чате Telegram. Введите <code>@igrushek_net_bot море</code>.</p>
 
 <p align="center">
-  <a href="https://t.me/igrushek_net_bot"><strong>Открыть бота&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/igrushek-net/blob/main/CATALOG.md">Каталог игр</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/igrushek-net">Код</a>
+  <a href="https://t.me/igrushek_net_bot"><strong>Играть&nbsp;→</strong></a> · <a href="https://github.com/smisla-net/igrushek-net/blob/main/CATALOG.md">Каталог игр</a> · <a href="https://github.com/smisla-net/igrushek-net">Код</a>
 </p>
 
 <h3 align="center">
@@ -69,7 +69,7 @@
 <p align="center">Выставьте тестовый счёт и посмотрите, как магазин узнаёт об оплате.</p>
 
 <p align="center">
-  <a href="https://demo.huetix.smisla.net/"><strong>Открыть демо&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://docs.huetix.smisla.net/ru/">Документация</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/huetix">Код</a>
+  <a href="https://demo.huetix.smisla.net/"><strong>Демо&nbsp;→</strong></a> · <a href="https://docs.huetix.smisla.net/ru/">Документация</a> · <a href="https://github.com/smisla-net/huetix">Код</a>
 </p>
 
 <h3 align="center">
@@ -89,5 +89,5 @@
 <p align="center">Настройте SSH, Docker и Coolify на Debian или Ubuntu и проверьте восстановление из копии.</p>
 
 <p align="center">
-  <a href="https://docs.solo-vps.smisla.net/ru/quick-start/"><strong>Настроить сервер&nbsp;→</strong></a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/solo-vps/blob/main/README.md">Руководство</a> &nbsp;·&nbsp; <a href="https://github.com/smisla-net/solo-vps">Код</a>
+  <a href="https://docs.solo-vps.smisla.net/ru/quick-start/"><strong>Установка&nbsp;→</strong></a> · <a href="https://github.com/smisla-net/solo-vps/blob/main/README.md">Справка</a> · <a href="https://github.com/smisla-net/solo-vps">Код</a>
 </p>
